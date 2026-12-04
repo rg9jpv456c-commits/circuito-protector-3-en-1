@@ -27,7 +27,7 @@ jobs:
       - name: Run Tiny Tapeout Precheck
         uses: TinyTapeout/tt-gds-action/precheck@ttgf26c
 
-    viewer:
+  viewer:
     needs: gds
     runs-on: ubuntu-24.04
     environment:
@@ -37,4 +37,3 @@ jobs:
       id-token: write   # to verify the deployment originates from an appropriate source
     steps:
       - uses: TinyTapeout/tt-gds-action/viewer@ttgf26c
-
